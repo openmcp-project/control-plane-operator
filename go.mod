@@ -30,7 +30,7 @@ require (
 // Renamed from ThalesIgnite to ThalesGroup and then to eclipse-keypont; old versions still declare the old path,
 // causing a path mismatch. Required by ocm.software/ocm (transitive via control-plane-operator)
 // through sigstore/cosign.
-replace github.com/ThalesIgnite/crypto11 => github.com/eclipse-keypont/crypto11 v1.6.8
+replace github.com/ThalesIgnite/crypto11 => github.com/eclipse-keypont/crypto11/v2 v2.0.0
 
 require (
 	buf.build/gen/go/bufbuild/protovalidate/protocolbuffers/go v1.36.11-20260709200747-435963d16310.1 // indirect
