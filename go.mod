@@ -5,10 +5,10 @@ go 1.27.4
 require (
 	github.com/crossplane-contrib/xp-testing v1.10.2
 	github.com/crossplane/crossplane/apis/v2 v2.5.0
-	github.com/fluxcd/helm-controller/api v1.7.2
-	github.com/fluxcd/kustomize-controller/api v1.10.2
+	github.com/fluxcd/helm-controller/api v1.7.3
+	github.com/fluxcd/kustomize-controller/api v1.10.3
 	github.com/fluxcd/pkg/apis/meta v1.40.0
-	github.com/fluxcd/source-controller/api v1.10.2
+	github.com/fluxcd/source-controller/api v1.10.3
 	github.com/go-logr/logr v1.4.4
 	github.com/google/go-cmp v0.7.0
 	github.com/openmcp-project/controller-utils v0.35.0
