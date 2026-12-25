@@ -8,7 +8,7 @@ image:
   repository: ghcr.io/openmcp-project/images/control-plane-operator
   pullPolicy: IfNotPresent
   # Overrides the image tag whose default is the chart appVersion.
-  tag: v0.5.10
+  tag: v0.5.10@sha256:fef268d350f36cd25279fde3d47666b70e3819bdbc13e4ce49b1973dd82487d4
 
 imagePullSecrets: []
 nameOverride: ""
